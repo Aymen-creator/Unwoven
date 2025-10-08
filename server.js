@@ -300,7 +300,7 @@ const showItemsToFlag = async (chatId) => {
 }
 
 // Webhook endpoint
-app.post("/webhooks", async (req, res) => {
+app.post("/webhook", async (req, res) => {
   const update = req.body
   // Handle inline button callbacks
   if (update.callback_query) {
@@ -1301,4 +1301,5 @@ if (process.env.NODE_ENV !== "production") {
     console.log(`Server running locally on http://localhost:${PORT}`)
     console.log("Set your webhook to: YOUR_NGROK_URL/webhook")
   })
+
 }
